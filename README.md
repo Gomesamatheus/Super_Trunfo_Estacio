@@ -53,7 +53,7 @@ Abra o seu terminal ou prompt de comando e siga os passos abaixo.
 
 1.  **Clone o repositório** (se ainda não o fez):
     ```bash
-    git clone <URL_DO_SEU_REPOSITORIO>
+    git clone https://github.com/Gomesamatheus/Super_Trunfo_Estacio.git
     cd Super_Trunfo_Estacio
     ```
 
